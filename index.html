@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicholas Riccio | Cybersecurity</title>
+<meta name="description" content="Aspiring security analyst with a home SOC lab, detection projects and IBM, Cisco and Google cybersecurity credentials.">
+<style>
+:root{--bg:#fafbfd;--panel:#fff;--line:#e2e7f0;--text:#14203a;--muted:#5a6783;--accent:#1556c4;--accent-soft:#e8f0fe}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0d1322;--panel:#141d33;--line:#243251;--text:#e8edf8;--muted:#9aa8c4;--accent:#6aa8ff;--accent-soft:#1a2848}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+h1,h2,h3,nav,.btn,.tag,.meta{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+nav{border-bottom:1px solid var(--line);background:var(--panel)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px;font-size:15px}
+nav b{font-size:16px}
+nav div a{margin-left:18px;color:var(--muted)}
+.hero{padding:70px 0 34px}
+.hero h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:0 0 10px}
+.hero .role{font-family:system-ui,sans-serif;color:var(--accent);font-weight:600;font-size:18px;margin:0 0 18px}
+.hero p{max-width:640px;color:var(--muted);font-size:19px;margin:0}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;border:1px solid var(--line);color:var(--text);font-size:15px;background:var(--panel)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 16px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{font-size:16.5px;margin:0 0 6px}
+.card p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.tag{font-size:13px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 11px}
+ul.clean{margin:0;padding-left:20px;color:var(--muted);font-size:16px}
+ul.clean li{margin:4px 0}
+.cols{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.meta{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:26px 0 46px;font-family:system-ui,sans-serif;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Nicholas Riccio</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Nicholas Riccio</h1>
+  <p class="role">Cybersecurity | Detection and SOC</p>
+  <p>I build and monitor my own security lab, write detection rules, and develop small security tools. I'm looking for an entry-level security analyst role.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">View projects</a>
+    <a class="btn" href="#contact">Contact</a>
+    <a class="btn" href="https://github.com/heemsec">GitHub</a>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p style="margin:0;color:var(--muted)">I run a home SOC lab on Proxmox with Wazuh for detection, AdGuard Home for DNS filtering and Grafana for dashboards. I also build embedded security sensors on ESP32 hardware and ship alerts into the SIEM. Alongside the hands-on work I hold 22 cybersecurity badges from Google, IBM and Cisco, and I'm preparing for CompTIA Security+.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="cols">
+    <div class="card"><h3>Detection and monitoring</h3><ul class="clean"><li>Wazuh agents, decoders and rules</li><li>Syslog pipelines</li><li>Log analysis with Splunk</li></ul></div>
+    <div class="card"><h3>Networking and systems</h3><ul class="clean"><li>Proxmox, Docker, Linux (Arch-based)</li><li>DNS, reverse proxy, VLAN concepts</li><li>Wireshark, Nmap</li></ul></div>
+    <div class="card"><h3>Offensive practice</h3><ul class="clean"><li>Kali and Parrot OS labs</li><li>Metasploit and Burp Suite</li><li>TryHackMe and HackTheBox</li></ul></div>
+    <div class="card"><h3>Scripting</h3><ul class="clean"><li>Python (sockets, Scapy)</li><li>Bash</li><li>SQL for security analysis</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Selected projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Home SOC lab</h3><p>Proxmox host running Wazuh, AdGuard Home, Nginx Proxy Manager, Grafana and Uptime Kuma, with agents reporting from lab machines.</p><div class="tags"><span class="tag">Wazuh</span><span class="tag">Proxmox</span><span class="tag">Docker</span></div></div>
+    <div class="card"><h3>ESP32 Wi-Fi intrusion detector</h3><p>Passive sensor that detects deauthentication floods and rogue access points and sends alerts to Wazuh over syslog.</p><div class="tags"><span class="tag">ESP32-S3</span><span class="tag">802.11</span><span class="tag">SIEM</span></div></div>
+    <div class="card"><h3>Android hardening guide</h3><p>Documented no-root hardening and tooling for a stock Android phone, with session logs for every change.</p><div class="tags"><span class="tag">Android</span><span class="tag">ADB</span></div><p style="margin-top:12px"><a href="https://github.com/heemsec/android-hardening-and-tooling">View on GitHub</a></p></div>
+    <div class="card"><h3>Network-wide DNS filtering</h3><p>Shared blocklist repo feeding AdGuard Home, with heartbeat and daily stats pushed back automatically.</p><div class="tags"><span class="tag">DNS</span><span class="tag">AdGuard Home</span></div><p style="margin-top:12px"><a href="https://github.com/heemsec/guardian">View on GitHub</a></p></div>
+  </div>
+  <p class="meta" style="margin-top:16px">More lab builds and write-ups: <a href="https://heemsec.github.io">heemsec.github.io</a></p>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+  <h2>Credentials</h2>
+  <div class="cols">
+    <div class="card"><h3>Google</h3><ul class="clean"><li>Google Cybersecurity Professional Certificate (v2)</li></ul></div>
+    <div class="card"><h3>IBM</h3><ul class="clean"><li>Cybersecurity Analyst Professional Certificate (V2)</li><li>Incident Response and Digital Forensics</li><li>Penetration Testing, Threat Hunting and Cryptography</li><li>Cybersecurity Architecture (V2)</li><li>Plus 10 further IBM cybersecurity courses</li></ul></div>
+    <div class="card"><h3>Cisco Networking Academy</h3><ul class="clean"><li>Junior Cybersecurity Analyst Career Path</li><li>Ethical Hacker</li><li>Cyber Threat Management</li><li>Introduction to Cybersecurity</li><li>Networking Basics</li><li>Python Essentials 1 and 2</li></ul></div>
+    <div class="card"><h3>In progress</h3><ul class="clean"><li>CompTIA Security+ SY0-701</li><li>ISC2 Certified in Cybersecurity</li></ul></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p style="margin:0 0 14px;color:var(--muted)">Open to entry-level security analyst and SOC roles. The best way to reach me is email.</p>
+  <ul class="clean" style="list-style:none;padding:0">
+    <li>Email: <a href="mailto:nicholas@nicholasriccio.dev">nicholas@nicholasriccio.dev</a></li>
+    <li>LinkedIn: <a href="https://www.linkedin.com/in/nicholas-riccio-09584a412">linkedin.com/in/nicholas-riccio-09584a412</a></li>
+    <li>GitHub: <a href="https://github.com/heemsec">github.com/heemsec</a></li>
+    <li>Lab portfolio: <a href="https://heemsec.github.io">heemsec.github.io</a></li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">Nicholas Riccio | Cybersecurity</div></footer>
+</body>
+</html>
