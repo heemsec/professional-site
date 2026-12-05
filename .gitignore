@@ -1,0 +1,15 @@
+# Local environment
+.env*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor and IDE directories
+.idea/
+.vscode/
+.vs/
+
+# Dependencies and logs
+node_modules/
+*.log
